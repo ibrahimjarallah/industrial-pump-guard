@@ -89,3 +89,4 @@ This repository is the flagship implementation and evidence store for the 90-day
 - Robust telemetry framing and fault handling.
 - Linux gateway application and Yocto image.
 - Integration, reproducible builds, tests and portfolio demonstration.
+# industrial-pump-guard
