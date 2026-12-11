@@ -1,0 +1,49 @@
+# Build outputs
+/build/
+/cmake-build-*/
+/out/
+*.o
+*.a
+*.so
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.d
+*.su
+compile_commands.json
+CMakeUserPresets.json
+
+# Debug and test artifacts
+*.log
+*.core
+core
+
+# Editor and temporary files
+*~
+*.swp
+*.swo
+.DS_Store
+
+# Python tooling (if later added)
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Yocto / BitBake generated data; keep source layers and recipes tracked
+/build-*/
+/tmp/
+/sstate-cache/
+/downloads/
+/cache/
+/bitbake-cookerdaemon.log
+
+# Credentials and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
